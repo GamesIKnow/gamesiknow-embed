@@ -1,0 +1,77 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "gamesiknow/embed",
+	"version": "1.0.1",
+	"title": "Games I Know Game",
+	"category": "widgets",
+	"icon": "games",
+	"description": "Embed browser games in WordPress with a responsive game widget.",
+	"textdomain": "gamesiknow-embed",
+	"attributes": {
+		"game": {
+			"type": "string",
+			"default": "tic-tac-toe"
+		},
+		"width": {
+			"type": "string",
+			"default": "500px"
+		},
+		"height": {
+			"type": "number",
+			"default": 720
+		},
+		"maxWidth": {
+			"type": "string",
+			"default": ""
+		},
+		"align": {
+			"type": "string",
+			"default": "none"
+		},
+		"theme": {
+			"type": "string",
+			"default": "default"
+		},
+		"mode": {
+			"type": "string",
+			"default": "default"
+		},
+		"campaignId": {
+			"type": "string",
+			"default": ""
+		},
+		"borderRadius": {
+			"type": "number",
+			"default": 12
+		},
+		"shadow": {
+			"type": "string",
+			"default": "none"
+		},
+		"lazy": {
+			"type": "boolean",
+			"default": true
+		},
+		"allowFullscreen": {
+			"type": "boolean",
+			"default": true
+		},
+		"className": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"left",
+			"center",
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "gamesiknow-embed-block-editor",
+	"style": "gamesiknow-embed-style",
+	"editorStyle": "gamesiknow-embed-block-editor-style"
+}
