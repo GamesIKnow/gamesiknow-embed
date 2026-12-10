@@ -1,0 +1,498 @@
+.gamesiknow-admin {
+	max-width: 1180px;
+}
+
+.gamesiknow-brand-hero {
+	position: relative;
+	overflow: hidden;
+	min-height: 210px;
+	margin: 24px 0;
+	border: 1px solid #1f2a57;
+	border-radius: 8px;
+	background: #07112d;
+	color: #fff;
+	box-shadow: 0 16px 42px rgba(10, 16, 38, 0.18);
+}
+
+.gamesiknow-brand-hero-bg {
+	position: absolute;
+	inset: 0;
+	background-image: linear-gradient(90deg, rgba(7, 10, 34, 0.36), rgba(7, 10, 34, 0.12)), url("gamesiknow-banner.png");
+	background-position: center;
+	background-size: cover;
+	opacity: 0.92;
+}
+
+.gamesiknow-brand-hero-content {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 24px;
+	min-height: 210px;
+	padding: 28px;
+}
+
+.gamesiknow-brand-lockup {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	max-width: 720px;
+}
+
+.gamesiknow-brand-logo,
+.gamesiknow-card-logo {
+	width: 72px;
+	height: 72px;
+	border-radius: 8px;
+	box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+}
+
+.gamesiknow-brand-lockup h1 {
+	margin: 0 0 8px;
+	color: #fff;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.gamesiknow-brand-lockup p {
+	max-width: 620px;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.82);
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+.gamesiknow-brand-actions {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 12px;
+	min-width: 170px;
+}
+
+.gamesiknow-connection-pill,
+.gamesiknow-status-pill,
+.gamesiknow-status-badge {
+	display: inline-flex;
+	align-items: center;
+	width: fit-content;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1;
+	letter-spacing: 0;
+}
+
+.gamesiknow-connection-pill {
+	padding: 9px 12px;
+	color: #fff;
+	background: rgba(255, 255, 255, 0.16);
+}
+
+.gamesiknow-connection-pill.is-connected,
+.gamesiknow-status-card.is-connected .gamesiknow-status-pill {
+	background: #e7f8ef;
+	color: #096138;
+}
+
+.gamesiknow-connection-pill.needs-setup,
+.gamesiknow-status-card.needs-setup .gamesiknow-status-pill {
+	background: #fff3cd;
+	color: #7a4d00;
+}
+
+.gamesiknow-card {
+	padding: 24px;
+	margin: 0 0 20px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 8px 26px rgba(10, 16, 38, 0.06);
+}
+
+.gamesiknow-card h2 {
+	margin: 0 0 12px;
+	color: #1d2327;
+	font-size: 18px;
+	line-height: 1.3;
+}
+
+.gamesiknow-card p {
+	color: #50575e;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.gamesiknow-card-description {
+	margin-top: -4px;
+	color: #646970;
+}
+
+.gamesiknow-card-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 20px;
+	margin-bottom: 16px;
+}
+
+.gamesiknow-status-badge {
+	padding: 7px 10px;
+	background: #eef4ff;
+	color: #1d4ed8;
+}
+
+.gamesiknow-dashboard-grid,
+.gamesiknow-settings-layout,
+.gamesiknow-generator-layout {
+	display: grid;
+	gap: 20px;
+}
+
+.gamesiknow-dashboard-grid {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gamesiknow-settings-layout {
+	align-items: start;
+	grid-template-columns: minmax(0, 1fr) 340px;
+}
+
+.gamesiknow-generator-layout {
+	align-items: start;
+	grid-template-columns: minmax(520px, 1fr) minmax(280px, 420px);
+}
+
+.gamesiknow-generator-output {
+	max-width: 420px;
+}
+
+.gamesiknow-settings-sidebar {
+	position: sticky;
+	top: 48px;
+}
+
+.gamesiknow-partner-alert {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 0 0 20px;
+	padding: 16px 18px;
+	border: 1px solid #f0c36d;
+	border-left: 4px solid #dba617;
+	border-radius: 8px;
+	background: #fff8e5;
+	color: #1d2327;
+	box-shadow: 0 8px 24px rgba(10, 16, 38, 0.06);
+}
+
+.gamesiknow-partner-alert-icon {
+	display: inline-flex;
+	flex: 0 0 38px;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border-radius: 8px;
+	background: #ffe8a3;
+	color: #7a4d00;
+}
+
+.gamesiknow-partner-alert-icon .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+
+.gamesiknow-partner-alert-content {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.gamesiknow-partner-alert h2 {
+	margin: 0 0 3px;
+	color: #1d2327;
+	font-size: 15px;
+	line-height: 1.35;
+}
+
+.gamesiknow-partner-alert p {
+	margin: 0;
+	color: #50575e;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.gamesiknow-partner-alert .button {
+	flex: 0 0 auto;
+}
+
+.gamesiknow-partner-card {
+	border-color: #c7d2fe;
+	background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+}
+
+.gamesiknow-card-logo {
+	margin-bottom: 16px;
+}
+
+.gamesiknow-setup-list,
+.gamesiknow-size-list {
+	margin: 16px 0 0;
+}
+
+.gamesiknow-setup-list {
+	padding-left: 22px;
+	color: #3c434a;
+}
+
+.gamesiknow-setup-list li {
+	margin-bottom: 10px;
+}
+
+.gamesiknow-size-list {
+	list-style: none;
+	padding: 0;
+}
+
+.gamesiknow-size-list li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 0;
+	border-top: 1px solid #eef0f3;
+}
+
+.gamesiknow-action-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+}
+
+.gamesiknow-action-row-stacked {
+	flex-direction: column;
+	align-items: stretch;
+	margin-top: 18px;
+}
+
+.gamesiknow-action-row-stacked .button {
+	text-align: center;
+}
+
+.gamesiknow-definition-list {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 10px 18px;
+	margin: 0;
+}
+
+.gamesiknow-definition-list dt {
+	color: #646970;
+	font-weight: 600;
+}
+
+.gamesiknow-definition-list dd {
+	margin: 0;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.gamesiknow-status-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 18px;
+}
+
+.gamesiknow-settings-form {
+	padding: 0;
+	overflow: hidden;
+}
+
+.gamesiknow-settings-card-header {
+	align-items: center;
+	padding: 24px;
+	margin-bottom: 0;
+	border-bottom: 1px solid #eef0f3;
+}
+
+.gamesiknow-settings-form > h2,
+.gamesiknow-settings-form > p:not(.submit) {
+	display: none;
+}
+
+.gamesiknow-settings-form .form-table {
+	margin: 0;
+}
+
+.gamesiknow-settings-form .form-table th,
+.gamesiknow-settings-form .form-table td {
+	padding: 22px 24px;
+	border-bottom: 1px solid #eef0f3;
+	vertical-align: top;
+}
+
+.gamesiknow-settings-form .form-table th {
+	width: 230px;
+	color: #1d2327;
+	font-weight: 700;
+}
+
+.gamesiknow-settings-form input[type="text"],
+.gamesiknow-settings-form input[type="number"],
+.gamesiknow-settings-form select,
+.gamesiknow-field input[type="text"],
+.gamesiknow-field input[type="number"],
+.gamesiknow-field select {
+	min-height: 40px;
+	border-color: #c3c4c7;
+	border-radius: 6px;
+}
+
+.gamesiknow-settings-form input.regular-text {
+	max-width: 420px;
+	width: 100%;
+}
+
+.gamesiknow-settings-form .description {
+	max-width: 620px;
+	margin-top: 8px;
+	color: #646970;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.gamesiknow-partner-input-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.gamesiknow-partner-save-button {
+	min-height: 40px !important;
+	padding: 0 16px !important;
+	border-radius: 4px !important;
+	font-weight: 600 !important;
+}
+
+.gamesiknow-shortcode-field {
+	width: 100%;
+	min-height: 42px;
+	margin-bottom: 14px;
+	padding: 8px 10px;
+	border-color: #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+	font-size: 14px;
+}
+
+.gamesiknow-shortcode-actions {
+	margin-top: 10px;
+}
+
+.gamesiknow-field-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.gamesiknow-field {
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+}
+
+.gamesiknow-field > span:first-child {
+	color: #1d2327;
+	font-weight: 700;
+}
+
+.gamesiknow-field input,
+.gamesiknow-field select {
+	width: 100%;
+}
+
+.gamesiknow-field-help {
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.45;
+}
+
+.gamesiknow-checkbox-field {
+	display: grid;
+	grid-template-columns: 20px 1fr;
+	align-items: start;
+	gap: 8px;
+}
+
+.gamesiknow-checkbox-field .gamesiknow-field-help {
+	grid-column: 2;
+}
+
+.gamesiknow-copy-status {
+	display: inline-block;
+	margin-left: 10px;
+	color: #096138;
+	font-weight: 600;
+}
+
+.gamesiknow-help pre {
+	overflow: auto;
+	padding: 12px;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+@media (max-width: 1100px) {
+	.gamesiknow-settings-layout,
+	.gamesiknow-generator-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.gamesiknow-settings-sidebar {
+		position: static;
+	}
+}
+
+@media (max-width: 782px) {
+	.gamesiknow-brand-hero-content,
+	.gamesiknow-brand-lockup {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.gamesiknow-brand-actions {
+		align-items: flex-start;
+		width: 100%;
+	}
+
+	.gamesiknow-dashboard-grid,
+	.gamesiknow-field-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.gamesiknow-settings-form .form-table th,
+	.gamesiknow-settings-form .form-table td {
+		display: block;
+		width: auto;
+		padding: 16px 20px;
+	}
+
+	.gamesiknow-settings-card-header {
+		align-items: stretch;
+		flex-direction: column;
+		padding: 20px;
+	}
+
+	.gamesiknow-partner-alert {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}

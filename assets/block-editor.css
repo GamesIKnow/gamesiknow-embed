@@ -1,0 +1,82 @@
+.wp-block-gamesiknow-embed {
+	max-width: none;
+}
+
+.gamesiknow-embed-block {
+	padding: 4px;
+}
+
+.gamesiknow-editor-notice {
+	margin-bottom: 12px;
+}
+
+.gamesiknow-editor-summary-card {
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.gamesiknow-editor-summary-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 14px 16px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.gamesiknow-editor-summary-header p {
+	margin: 4px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+.gamesiknow-editor-summary-badge {
+	max-width: 190px;
+	padding: 6px 9px;
+	border-radius: 999px;
+	background: #eef4ff;
+	color: #1d4ed8;
+	font-size: 12px;
+	font-weight: 700;
+	text-align: center;
+}
+
+.gamesiknow-editor-summary-body {
+	padding: 16px;
+	background: #f6f7f7;
+}
+
+.gamesiknow-editor-summary-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 160px;
+	padding: 18px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	color: #50575e;
+	text-align: center;
+}
+
+.gamesiknow-editor-summary-placeholder.is-error {
+	border-color: #d63638;
+	color: #8a2424;
+}
+
+.gamesiknow-editor-summary-placeholder p {
+	margin: 8px 0;
+}
+
+.gamesiknow-editor-shortcode {
+	display: inline-block;
+	margin-top: 4px;
+	padding: 6px 8px;
+	border-radius: 6px;
+	background: #f0f0f1;
+	color: #1d2327;
+}
