@@ -1,0 +1,25 @@
+{
+	"name": "gamesiknow-embed",
+	"version": "1.0.0",
+	"description": "WordPress plugin for embedding Games I Know browser games.",
+	"private": true,
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"check": "npm run check:js && npm run check:json",
+		"check:js": "node --check assets/admin.js && node --check src/block/index.js && node --check src/block/edit.js && node --check src/block/save.js",
+		"check:json": "node -e \"for (const f of ['src/block/block.json','package.json']) JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('json ok')\"",
+		"build": "node scripts/build-zip.mjs"
+	},
+	"files": [
+		"assets",
+		"includes",
+		"languages",
+		"src/block",
+		"gamesiknow-embed.php",
+		"readme.txt",
+		"uninstall.php"
+	],
+	"engines": {
+		"node": ">=18"
+	}
+}
